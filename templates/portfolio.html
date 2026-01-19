@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Designet</title>
+    <link rel="stylesheet" href="static/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <h1>Designet</h1>
+          <p class="tag">Web Developer • Weather Technician • Farmer</p>
+        </div>
+        <nav class="nav">
+          <a href="/">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#farming">Farming</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="hero" class="hero">
+        <div class="hero-content">
+          <h2>Hello, I'm <span class="highlight">Bismark</span></h2>
+          <p class="lead">BSc Computer Science graduate building clean web apps with Python & Flask. Currently learning React Native.</p>
+          <p class="sublead">By day: Weather Technician at Ghana Meteorological Agency<br>By weekend: Managing banana, cocoa & coconut farms</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="static/images/profile.jpg" alt="Bismark Yalla" onerror="this.style.display='none'" />
+        </div>
+      </section>
+
+      <section id="about" class="section-card">
+        <h3>About Me</h3>
+        <p>I love writing clean, maintainable code that solves real problems. From meteorological data systems to farm management tools — I enjoy bridging technology and everyday life.</p>
+        <div class="stack">
+          <div><strong>Core Stack:</strong> Python, Flask, JavaScript, HTML/CSS</div>
+          <div><strong>Exploring:</strong> React Native, Mobile Development</div>
+        </div>
+      </section>
+
+      <section id="skills" class="section-card">
+        <h3>Skills</h3>
+        <div class="skills-grid">
+          <div class="skill">Web Development</div>
+          <div class="skill">Python / Flask</div>
+          <div class="skill">JavaScript (ES6+)</div>
+          <div class="skill">React Native</div>
+          <div class="skill">Git & GitHub</div>
+          <div class="skill">Basic DevOps</div>
+          <div class="skill">Data Analysis</div>
+          <div class="skill">Meteorological Systems</div>
+        </div>
+      </section>
+
+      <section id="experience" class="section-card">
+        <h3>Experience</h3>
+        <div class="job">
+          <h4>Weather Technician</h4>
+          <p class="company">Ghana Meteorological Agency</p>
+          <p>Collecting, analyzing, and reporting meteorological data to support accurate weather forecasting and climate services across Ghana.</p>
+        </div>
+      </section>
+
+      <section id="farming" class="section-card">
+        <h3>Farming</h3>
+        <p>I run a small family farm growing high-quality crops:</p>
+        <ul class="farming-list">
+          <li>Banana (Apem, Apantu varieties)</li>
+          <li>Cocoa (Hybrid & Amelonado)</li>
+          <li>Coconut & Plantain</li>
+        </ul>
+        <div class="gallery">
+          <img src="images/farm1.jpg" alt="Banana farm" onerror="this.style.display='none'"/>
+          <img src="images/farm2.jpg" alt="Cocoa farm" onerror="this.style.display='none'"/>
+          <img src="images/farm3.jpg" alt="Coconut trees" onerror="this.style.display='none'"/>
+        </div>
+      </section>
+
+      <section id="projects" class="section-card">
+        <h3>Projects</h3>
+        
+        <div class="projects-grid">
+          <div class="project-card">
+            <h4>Gracefield Aut</h4>
+            <p>Web application project</p>
+            <a href="https://gracefieldaut.netlify.app" target="_blank" rel="noopener" class="project-link">Visit →</a>
+          </div>
+          <div class="project-card">
+            <h4>Twins DNT Beg</h4>
+            <p>Interactive web project</p>
+            <a href="https://twinsdntbeg.netlify.app" target="_blank" rel="noopener" class="project-link">Visit →</a>
+          </div>
+          <div class="project-card">
+            <h4>Lucky Tek Innovations</h4>
+            <p>Technology solutions showcase</p>
+            <a href="https://luckytekinnovations.netlify.app" target="_blank" rel="noopener" class="project-link">Visit →</a>
+          </div>
+        </div>
+
+        <hr style="margin: 24px 0; border: none; border-top: 1px solid rgba(11,17,32,0.06);">
+
+        <p>All my open-source work and experiments live on GitHub:</p>
+        <p class="github-link">
+          <a href="https://github.com/markyalla" target="_blank" rel="noopener">
+            github.com/markyalla →
+          </a>
+        </p>
+      </section>
+
+      <section id="contact" class="section-card">
+        <h3>Contact</h3>
+        <p>Always open to interesting conversations and opportunities.</p>
+        <ul class="contact-list">
+            <li>📞 +233 541512558</li>
+            <li>✉️ <a href="mailto:bismarkasomani92@gmail.com">bismarkasomani92@gmail.com</a></li>
+          <li>GitHub <a href="https://github.com/markyalla" target="_blank">@markyalla</a></li>
+          <li>LinkedIn <a href="https://www.linkedin.com/in/bismark-asomani-9900962b9/" target="_blank">Bismark Asomani</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© 2025 Mark Yalla — Built with care in Ghana</small>
+      </div>
+    </footer>
+
+    <!-- Image Modal -->
+    <div id="image-modal" class="modal-overlay" aria-hidden="true">
+      <span class="close" id="modal-close">✕</span>
+      <img id="modal-img" src="" alt="Enlarged view"/>
+    </div>
+
+    <script src="static/js/main.js"></script>
+  </body>
+</html>

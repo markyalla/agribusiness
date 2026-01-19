@@ -1,0 +1,42 @@
+@startuml
+title MRP System Context Diagram
+
+actor User
+
+rectangle "MRP System" {
+  (register)
+  (login)
+  (logout)
+  (calculate livestock)
+  (calculate BOM)
+  (calculate crops)
+  (browse product)
+  (select product)
+  (add agroproduct)
+  (contact supplier)
+  (lodging complaint)
+  (join community forum)
+  (add discussion)
+  (add comment)
+  (view discussions and comments)
+}
+
+User -- (register)
+User -- (login)
+User -- (logout)
+User -- (calculate livestock)
+User -- (calculate BOM)
+User -- (calculate crops)
+User -- (browse product)
+User -- (select product)
+User -- (add agroproduct)
+User -- (contact supplier)
+User -- (lodging complaint)
+User -- (join community forum)
+User -- (add discussion)
+User -- (add comment)
+User -- (view discussions and comments)
+
+
+
+@enduml
